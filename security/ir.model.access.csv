@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cc_zapchast_user,cc.zapchast user,model_cc_zapchast,base.group_user,1,1,1,1
+access_cc_zapchast_category_user,cc.zapchast.category user,model_cc_zapchast_category,base.group_user,1,1,1,1
+access_cc_zapchast_move_user,cc.zapchast.move user,model_cc_zapchast_move,base.group_user,1,1,1,1
+access_cc_employee_zapchast_user,cc.employee.zapchast user,model_cc_employee_zapchast,base.group_user,1,1,1,1

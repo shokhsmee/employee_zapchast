@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+  <!-- Actions (unchanged) -->
+  <record id="action_cc_zapchast" model="ir.actions.act_window">
+    <field name="name">Zapchastlar</field>
+    <field name="res_model">cc.zapchast</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <record id="action_cc_zapchast_category" model="ir.actions.act_window">
+    <field name="name">Kategoriyalar</field>
+    <field name="res_model">cc.zapchast.category</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <record id="action_cc_zapchast_move" model="ir.actions.act_window">
+    <field name="name">Zapchastlar tarixi</field>
+    <field name="res_model">cc.zapchast.move</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <record id="action_cc_employee_zapchast" model="ir.actions.act_window">
+    <field name="name">Qoldiqlar</field>
+    <field name="res_model">cc.employee.zapchast</field>
+    <field name="view_mode">list,form</field>
+  </record>
+
+  <!-- TOP-LEVEL APP MENU (no parent!) -->
+  <menuitem id="menu_zapchast_root"
+            name="Zapchastlar"
+            sequence="60"
+            web_icon="employee_zapchast,static/car-parts.png"/>
+
+  <!-- Submenus -->
+  <menuitem id="menu_cc_zapchast_catalog"
+            parent="menu_zapchast_root"
+            name="Zapchast katalogi"
+            action="employee_zapchast.action_cc_zapchast"
+            sequence="10"/>
+
+  <menuitem id="menu_cc_zapchast_categories"
+            parent="menu_zapchast_root"
+            name="Kategoriyalar"
+            action="employee_zapchast.action_cc_zapchast_category"
+            sequence="15"/>
+
+  <menuitem id="menu_cc_zapchast_history"
+            parent="menu_zapchast_root"
+            name="Zapchastlar tarixi"
+            action="employee_zapchast.action_cc_zapchast_move"
+            sequence="20"/>
+
+  <menuitem id="menu_cc_employee_zapchast"
+            parent="menu_zapchast_root"
+            name="Qoldiqlar"
+            action="employee_zapchast.action_cc_employee_zapchast"
+            sequence="30"/>
+
+</odoo>
